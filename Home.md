@@ -15,12 +15,44 @@ _Remark: The variable should not be reinitiated._
 
 Loggers contain one or more Stream Handler
 
+### Supported log levels
+* critical
+* error
+* warn
+* info
+* debug
+* trace
+
 ### Create/get logger
 
-```Python
+``` Python
 from nrt_logging.logger_manager import logger_manager.
 
 logger = logger_manager.get_logger('Logger Name')
+```
+
+### How to use a logger
+
+#### Print log
+``` Python
+logger.info('test 123')
+```
+
+#### Increase log level manually
+``` Python
+logger.info('parent')
+logger.increase_depth()
+logger.info('increased')
+logger.info('same level')
+logger.decrease_depth()
+logger.warn('decrease')
+```
+
+```
+logger.info('parent')
+logger.info('increased', manual_depth=ManualDepthEnum.INCREASE)
+logger.info('same level')
+logger.warn('decrease', manual_depth=ManualDepthEnum.DECREASE)
 ```
 
 ## Stream Handler
