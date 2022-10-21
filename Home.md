@@ -107,14 +107,32 @@ parameters are inherited. Parameters that are deeper in YAML file will be taken.
 |loggers|main|Required|loggers list|
 |name|logger|Required|Logger name|
 |stream_handlers|logger|Required|Stream Handlers list|
-|type|stream handler|Required|Stream handler type.<br>**Values:** console/file|
+|type|stream handler|Required|Stream handler type.<br>**Values:** console, file|
 |file_path|stream handler|Optional|File path for stream handler that writes to file|
 
 
 
 ``` YAML
-log_level: (Optional) str
-style: 
+log_level: str
+style: str
+date_format: str
+log_line_template: str
+log_yaml_elements: list
+loggers:
+  - name: str
+    log_level: str
+    style: str
+    date_format: str
+    log_line_template: str
+    log_yaml_elements: list
+    stream_handlers:
+      - type: str
+        file_path: str
+        log_level: str
+        style: str
+        date_format: str
+        log_line_template: str
+        log_yaml_elements: list
 ```
 
 
