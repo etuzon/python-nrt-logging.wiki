@@ -4,8 +4,8 @@ Logging prompts can be in Yaml format or in Line format.
 
 Automatic hierarchy and manual hierarchy are supported.
 
-* Automatic hierarchy: Logs hierarchy is determined by the level of the method in the Stack Trace
-* Manual hierarchy: Logs in the same methods hierarchy is determined by the user
+* **Automatic hierarchy:** Logs hierarchy is determined by the level of the method in the Stack Trace
+* **Manual hierarchy:** Logs in the same methods hierarchy is determined by the user
 
 ## logger_manager
 
