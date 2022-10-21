@@ -96,6 +96,9 @@ Configure loggers and stream handlers.
 
 parameters are inherited. Parameters that are deeper in YAML file will be taken.
 
+For Example: In case 'style' will be configured in 'stream_handlers' and in 'loggers' levels, then the parameter in 'stream_handlers' will be taken because it is at a deeper level. In case the parameter will be configured in 'loggers' level and not in 'stream_handlers' level, then 'stream_handlers' will inherit the parameter value from the logger.
+
+
 ### Parameters
 |Name|Level|Optional/Required|Description|
 |-|-|-|-|
@@ -111,7 +114,7 @@ parameters are inherited. Parameters that are deeper in YAML file will be taken.
 |file_path|stream handler|Optional|File path for stream handler that writes to file|
 
 
-
+### Structure
 ``` YAML
 log_level: str
 style: str
