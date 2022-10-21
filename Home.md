@@ -38,7 +38,7 @@ logger = logger_manager.get_logger('Logger Name')
 logger.info('test 123')
 ```
 
-#### Increase log level manually
+#### Increase/decrease log level manually
 ``` Python
 logger.info('parent')
 logger.increase_depth()
@@ -48,7 +48,7 @@ logger.decrease_depth()
 logger.warn('decrease')
 ```
 
-```
+``` Python
 logger.info('parent')
 logger.info('increased', manual_depth=ManualDepthEnum.INCREASE)
 logger.info('same level')
@@ -88,5 +88,21 @@ f_sh = FileStreamHandler(file_path='./path/log_name.txt')
 |log_yaml_elements|LogYamlElements|All|Elements in YAML style log.<br>**Example:**```log_elements=LogYamlElements(yaml_elements={LogElementEnum.DATE, LogElementEnum.LOG_LEVEL})```|
 |log_line_template|str|All|Log line template in LINE style. The supported keys are line_format in LogElementEnum.<br>**Example:** ```f'{LogElementEnum.DATE.line_format} {LogElementEnum.LOG_LEVEL.line_format} {LogElementEnum.MESSAGE.line_format}'```|
 |close||FileStreamHandler|Close Stream Handler.|
+
+## Configuration file
+
+log_manager config file in YAML style.
+Configure loggers and stream handlers.
+
+parameters are inherited. Parameters that are deeper in YAML file will be taken.
+
+### Parameters
+|Name|Level|Optional/Required
+
+
+``` YAML
+log_level: (Optional) str
+style
+```
 
 
