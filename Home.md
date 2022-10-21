@@ -48,6 +48,10 @@ f_sh = FileStreamHandler()
 
 ### Configure Stream Handler
 
+|Name | Type       | Supported by Stream Handler| Description|
+|-|-|-|-|
+|style|LogStyleEnum|All|Log style will be line (LogStyleEnum.LINE) or YAML style (LogStyleEnum.YAML)<br>Default: LogStyleEnum.LINE|
+|log_level|LogLevelEnum|All|Stream Handler log level. only logs that are in level from SH level will be printed<br>Default: LogLevelEnum.INFO|
 
 
 
