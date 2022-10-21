@@ -97,12 +97,24 @@ Configure loggers and stream handlers.
 parameters are inherited. Parameters that are deeper in YAML file will be taken.
 
 ### Parameters
-|Name|Level|Optional/Required
+|Name|Level|Optional/Required|Description|
+|-|-|-|-|
+|log_level|all|Optional|Stream Handler log level.<br>**Values:** CRITICAL, ERROR, WARN, INFO, DEBUG, TRACE|
+|style|all|Optional|Stream Handler log style.<br>**Values:** yaml, line|
+|date_format|all|Optional|Date format|in datetime style|
+|log_line_template|all|Optional|Log line template when stream handler is in line style|
+|log_yaml_elements|all|Optional|List of log yaml elements when stream handler is in YAML style.<br>**Values in list:** date, log_level, path, method, line_number, message|
+|loggers|main|Required|loggers list|
+|name|logger|Required|Logger name|
+|stream_handlers|logger|Required|Stream Handlers list|
+|type|stream handler|Required|Stream handler type.<br>**Values:** console/file|
+|file_path|stream handler|Optional|File path for stream handler that writes to file|
+
 
 
 ``` YAML
 log_level: (Optional) str
-style
+style: 
 ```
 
 
