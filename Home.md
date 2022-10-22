@@ -1,3 +1,5 @@
+# NRT-Logging
+
 Hierarchical logging help to group logs that are related to the same code flow.
 
 Log style can be styled in Yaml format or in Line format.
