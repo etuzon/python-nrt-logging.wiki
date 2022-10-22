@@ -179,4 +179,8 @@ loggers:
         log_yaml_elements: list
 ```
 
+### Add configuration file to logger_mananger
 
+``` Python
+logger_manager.set_config(file_path='config/file/path.yaml')
+```
