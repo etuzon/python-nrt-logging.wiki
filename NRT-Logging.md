@@ -113,7 +113,7 @@ c_sh = ConsoleStreamHandler()
 # Create file Stream Handler
 f_sh = FileStreamHandler(file_path='./path/log_name.txt')
 ```
-#### Add Stream Handler to logger
+### Add Stream Handler to logger
 
 ``` Python
 logger.add_stream_handler(sh)
