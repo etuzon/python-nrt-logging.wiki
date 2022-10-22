@@ -1,6 +1,6 @@
 Hierarchical logging help to group logs that are related to the same code flow.
 
-Logging prompts can be in Yaml format or in Line format.
+Log style can be in Yaml format or in Line format.
 
 Automatic hierarchy and manual hierarchy are supported.
 
