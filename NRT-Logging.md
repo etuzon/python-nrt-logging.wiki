@@ -44,7 +44,7 @@ Automatic hierarchy and manual hierarchy are supported.
 
 ## logger_manager
 
-logger_manager manager the loggers.
+logger_manager manager the loggers.<br>
 _Remark: The variable should not be reinitiated._
 
 ## Logger
