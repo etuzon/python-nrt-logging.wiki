@@ -108,7 +108,7 @@ Stream handlers write output to stream (example: console, file).
 
 ``` Python
 from nrt_logging.logger_stream_handlers import \
-    ConsoleStreamHandler, FileStreamHandler
+    ConsoleStreamHandler
 
 # Create console Stream Handler
 c_sh = ConsoleStreamHandler()
