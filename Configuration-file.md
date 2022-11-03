@@ -1,0 +1,52 @@
+log_manager config file in YAML style.<br>
+Configure loggers and stream handlers.
+
+parameters are inherited. Parameters that are deeper in YAML file will be taken.
+
+**Example:** In case 'style' will be configured in 'stream_handlers' and in 'loggers' levels, then the parameter in 'stream_handlers' will be taken because it is at a deeper level. In case the parameter will be configured in 'loggers' level and not in 'stream_handlers' level, then 'stream_handlers' will inherit the parameter value from the logger.
+
+
+### Parameters
+|Name|Level|Optional/Required|Description|
+|-|-|-|-|
+|log_level|all|Optional|Stream Handler log level.<br>**Values:** CRITICAL, ERROR, WARN, INFO, DEBUG, TRACE|
+|style|all|Optional|Stream Handler log style.<br>**Values:** yaml, line|
+|date_format|all|Optional|Date format|in datetime style|
+|log_line_template|all|Optional|Log line template when stream handler is in line style|
+|log_yaml_elements|all|Optional|List of log yaml elements when stream handler is in YAML style.<br>**Values in list:** date, log_level, path, method, line_number, message|
+|loggers|main|Required|loggers list|
+|name|logger|Required|Logger name|
+|stream_handlers|logger|Required|Stream Handlers list|
+|type|stream handler|Required|Stream handler type.<br>**Values:** console, file|
+|file_path|stream handler|Optional|File path for stream handler that writes to file|
+
+
+### Structure
+``` YAML
+log_level: str
+style: str
+date_format: str
+log_line_template: str
+log_yaml_elements: list
+loggers:
+  - name: str
+    log_level: str
+    style: str
+    date_format: str
+    log_line_template: str
+    log_yaml_elements: list
+    stream_handlers:
+      - type: str
+        file_path: str
+        log_level: str
+        style: str
+        date_format: str
+        log_line_template: str
+        log_yaml_elements: list
+```
+
+### Add configuration file to logger_mananger
+
+``` Python
+logger_manager.set_config(file_path='config/file/path.yaml')
+```
