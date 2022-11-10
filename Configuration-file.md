@@ -32,6 +32,10 @@ style: str
 date_format: str
 log_line_template: str
 log_yaml_elements: list
+is_limit_file_size: bool
+max_file_size: str
+files_amount: int
+is_zip: bool
 loggers:
   - name: str
     log_level: str
@@ -39,6 +43,10 @@ loggers:
     date_format: str
     log_line_template: str
     log_yaml_elements: list
+    is_limit_file_size: bool
+    max_file_size: str
+    files_amount: int
+    is_zip: bool
     stream_handlers:
       - type: str
         file_path: str
@@ -47,6 +55,10 @@ loggers:
         date_format: str
         log_line_template: str
         log_yaml_elements: list
+        is_limit_file_size: bool
+        max_file_size: str
+        files_amount: int
+        is_zip: bool
 ```
 
 ### Add configuration file to logger_mananger
