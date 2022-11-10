@@ -46,3 +46,6 @@ logger.warn('decrease', manual_depth=ManualDepthEnum.DECREASE)
 ### update_log_level(log_level: LogLevelEnum, is_update_sh: bool = True)
 * **log_level:** Logger log level
 * **is_update_sh:** True: Update also Stream handlers with log_level. False: not update Stream Handlers with log_level.
+
+### close_stream_handlers()
+Close all Stream Handlers.
