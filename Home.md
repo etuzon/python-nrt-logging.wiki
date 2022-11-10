@@ -4,6 +4,18 @@ Hierarchical logging help to group logs that are related to the same code flow.
 
 Log style can be styled in Yaml format or in Line format.
 
+#### Example of output in LINE format
+```YAML
+- log: 2022-10-21 21:30:16.361425 [INFO] [manual_hierarchy_line_logging.py.<module>:13] main level log
+  children:
+    - log: 2022-10-21 21:30:16.367386 [INFO] [manual_hierarchy_line_logging.py.<module>:15] child 1
+      children:
+        - log: 2022-10-21 21:30:16.373975 [INFO] [manual_hierarchy_line_logging.py.<module>:17] child 1_1
+    - log: 2022-10-21 21:30:16.380979 [INFO] [manual_hierarchy_line_logging.py.<module>:19] child 2
+- log: 2022-10-21 21:30:16.387013 [INFO] [manual_hierarchy_line_logging.py.<module>:21] continue main level
+```
+
+
 #### Example of output in YAML format
 ```YAML
 ---
@@ -29,16 +41,6 @@ children:
         message: Child 2
 ``` 
 
-#### Example of output in LINE format
-```YAML
-- log: 2022-10-21 21:30:16.361425 [INFO] [manual_hierarchy_line_logging.py.<module>:13] main level log
-  children:
-    - log: 2022-10-21 21:30:16.367386 [INFO] [manual_hierarchy_line_logging.py.<module>:15] child 1
-      children:
-        - log: 2022-10-21 21:30:16.373975 [INFO] [manual_hierarchy_line_logging.py.<module>:17] child 1_1
-    - log: 2022-10-21 21:30:16.380979 [INFO] [manual_hierarchy_line_logging.py.<module>:19] child 2
-- log: 2022-10-21 21:30:16.387013 [INFO] [manual_hierarchy_line_logging.py.<module>:21] continue main level
-```
 Automatic hierarchy and manual hierarchy are supported.
 
 * **Automatic hierarchy:** Logs hierarchy is determined by the level of the method in the Stack Trace
