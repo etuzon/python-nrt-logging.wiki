@@ -9,11 +9,14 @@ parameters are inherited. Parameters that are deeper in YAML file will be taken.
 ### Parameters
 |Name|Level|Optional/Required|Description|
 |-|-|-|-|
-|log_level|all|Optional|Stream Handler log level.<br>**Values:** CRITICAL, ERROR, WARN, INFO, DEBUG, TRACE|
-|style|all|Optional|Stream Handler log style.<br>**Values:** yaml, line|
+|log_level|all|Optional|Stream Handler log level.<br>**Values:** CRITICAL, ERROR, WARN, INFO, DEBUG, TRACE.<br>**Default:** INFO|
+|style|all|Optional|Stream Handler log style.<br>**Values:** yaml, line.<br>**Default:** line|
 |date_format|all|Optional|Date format|in datetime style|
 |log_line_template|all|Optional|Log line template when stream handler is in line style|
 |log_yaml_elements|all|Optional|List of log yaml elements when stream handler is in YAML style.<br>**Values in list:** date, log_level, path, method, line_number, message|
+|is_limit_file_size|all|Optional|Is log file size limited.<br>**Values:** true, false.<br>**Default:** false|
+|max_file_size|all|Optional|Maximum size of log file.<br>Used only if is_limit_file_size is true.<br>**Values:** [Number] [size unit].<br>**Examples:** "100000 B", "1500 KB", "100 MB", "10 GB", "1 TB".<br>**Default:** "10 MB"| 
+|files_amount|all|Optional|Archives log files amount|
 |loggers|main|Required|loggers list|
 |name|logger|Required|Logger name|
 |stream_handlers|logger|Required|Stream Handlers list|
