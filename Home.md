@@ -53,3 +53,4 @@ Automatic hierarchy and manual hierarchy are supported.
 >> [Logger](https://github.com/etuzon/Python-NRT-Logging/wiki/Logger)<br>
 >> [Stream Handler](https://github.com/etuzon/Python-NRT-Logging/wiki/Stream-Handler)<br>
 >> [Configuration file](https://github.com/etuzon/Python-NRT-Logging/wiki/Configuration-file)<br>
+>> [Release Notes](https://github.com/etuzon/Python-NRT-Logging/wiki/Release-Notes)<br>
