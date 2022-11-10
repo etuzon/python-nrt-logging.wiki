@@ -35,3 +35,14 @@ logger.info('same level')
 # Decrease logger depth, and print log
 logger.warn('decrease', manual_depth=ManualDepthEnum.DECREASE)
 ```
+
+## Additional methods
+
+### add_stream_handler(stream_handler: LoggerStreamHandlerBase, is_min_sh_logger_level: bool = True)
+  
+* **stream_handler:** Stream Handler.<br>
+* **is_min_sh_logger_level:** In case is true, then logger level is min(logger log level, stream handler log level).
+
+### update_log_level(log_level: LogLevelEnum, is_update_sh: bool = True)
+* **log_level:** Logger log level
+* **is_update_sh:** True: Update also Stream handlers with log_level. False: not update Stream Handlers with log_level.
