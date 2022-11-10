@@ -3,7 +3,10 @@ Configure loggers and stream handlers.
 
 parameters are inherited. Parameters that are deeper in YAML file will be taken.
 
-**Example:** In case 'style' will be configured in 'stream_handlers' and in 'loggers' levels, then the parameter in 'stream_handlers' will be taken because it is at a deeper level. In case the parameter will be configured in 'loggers' level and not in 'stream_handlers' level, then 'stream_handlers' will inherit the parameter value from the logger.
+**Example:** In case 'style' will be configured in 'stream_handlers' and in 'loggers' levels,<br>
+then the parameter in 'stream_handlers' will be taken, because it is at a deeper level.<br>
+In case the parameter will be configured in the 'loggers' level and not in the 'stream_handlers' level,<br>
+then 'stream_handlers' will inherit the parameter value from the logger.
 
 
 ### Parameters
@@ -66,3 +69,40 @@ loggers:
 ``` Python
 logger_manager.set_config(file_path='config/file/path.yaml')
 ```
+
+### Examples of configuration files
+
+#### Same Stream Handler in 2 loggers. (See Stream Handler name)
+``` YAML
+loggers:
+  - name: TEST1
+    log_level: INFO
+    stream_handlers:
+      - type: console
+        name: sh_name
+        log_level: DEBUG
+        style: line
+        log_line_template: 'Test $log_level$ $message$'
+  - name: TEST2
+    log_level: DEBUG
+    stream_handlers:
+      - type: console
+        name: sh_name
+```
+
+#### Limit file size and zip archives
+``` YAML
+loggers:
+  - name: TEST1
+    stream_handlers:
+      - type: file
+        file_path: temp/log_test_1.txt
+        log_level: DEBUG
+        style: line
+        is_limit_file_size: true
+        max_file_size: '1 MB'
+        files_amount: 2
+        is_zip: true
+```
+
+You can find more examples in [GitHub code](https://github.com/etuzon/Python-NRT-Logging/tree/main/baseline/config_files)
