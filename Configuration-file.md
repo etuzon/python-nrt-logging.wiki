@@ -18,7 +18,7 @@ then 'stream_handlers' will inherit the parameter value from the logger.
 |log_line_template|all|Optional|Log line template when stream handler is in line style|
 |log_yaml_elements|all|Optional|List of log yaml elements when stream handler is in YAML style.<br>**Values in list:** date, log_level, path, method, line_number, message|
 |is_limit_file_size|all|Optional|Is log file size limited.<br>**Values:** true, false.<br>**Default:** false|
-|max_file_size|all|Optional|Maximum size of log file.<br>Used only if is_limit_file_size is true.<br>**Values:** [Number] [size unit].<br>**Examples:** "100000 B", "1500 KB", "100 MB", "10 GB", "1 TB".<br>**Default:** "10 MB"| 
+|max_file_size|all|Optional|Maximum size of log file.<br>Used only if is_limit_file_size is true.<br>**Values:** [Number] [size unit].<br>**Examples:** '100000 B', '1500 KB', '100 MB', '10 GB', '1 TB'.<br>**Default:** '10 MB'| 
 |files_amount|all|Optional|Archives log files amount.<br>Used only if is_limit_file_size is true.<br>**Values:** >= 0<br>**Default:** 10|
 |is_zip|all|Optional|Is zip archive file.<br>**Values:** true, false.<br>**Default:** false.|
 |loggers|main|Required|loggers list|
