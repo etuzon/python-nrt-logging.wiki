@@ -1,3 +1,8 @@
+### Version 1.3.0
+ * **Add support in logger snapshot.**<br>
+   This feature allows snapshot method local and class variables values.<br>
+   Use can also snapshot upper stack levels, meaning method, and parent methods variables values.
+
 ### Version 1.2.0
 * **Add the same Stream Handler in multiple loggers.**<br>
   The feature is useful in case several classes print log to the same Stream Handler (That print to the same log),<br>
