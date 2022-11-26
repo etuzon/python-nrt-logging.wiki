@@ -40,7 +40,9 @@ logger.warn('decrease', manual_depth=ManualDepthEnum.DECREASE)
 ### snapshot(methods_depth: int = 1,  manual_depth: ManualDepthEnum = ManualDepthEnum.NO_CHANGE)
 Logger snapshot prints local methods and self variables values to log.<br>
 
-_Remark: logger will print snapshot in TRACE level._<br>
+_Remarks:_
+* _logger will print snapshot in TRACE level._<br>
+* _variables need to support \_\_str\_\_ so their output will be useful._<br>
 
 #### Take a snapshot of  LogSnapshot methods
 ``` Python
